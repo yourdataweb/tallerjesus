@@ -1,6 +1,6 @@
 # Taller Jesús
 
-> Taller a Carrer Major, 24, Vilanova i la Geltrú. Taller Jesús, amb atenció directa i telèfon de contacte.
+> Taller a Carrer Major, 24, , Vilanova i la Geltrú. Taller Jesús, amb atenció directa i telèfon de contacte.
 
 Taller · Vilanova i la Geltrú.
 
@@ -47,11 +47,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://tallerjesus.vilanovailageltru.info/) — default
-- [Español](https://tallerjesus.vilanovailageltru.info/es/)
-- [English](https://tallerjesus.vilanovailageltru.info/en/)
+- [Català](https://taller-jesus.vilanovailageltru.info/) — default
+- [Español](https://taller-jesus.vilanovailageltru.info/es/)
+- [English](https://taller-jesus.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://tallerjesus.vilanovailageltru.info
-- Sitemap: https://tallerjesus.vilanovailageltru.info/sitemap.xml
+- Home: https://taller-jesus.vilanovailageltru.info
+- Sitemap: https://taller-jesus.vilanovailageltru.info/sitemap.xml

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tallerjesus.vilanovailageltru.info/sitemap.xml
+Sitemap: https://taller-jesus.vilanovailageltru.info/sitemap.xml

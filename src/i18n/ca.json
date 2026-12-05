@@ -18,7 +18,7 @@
   "hero": {
     "eyebrow": "Carrer Major, 24 · Vilanova i la Geltrú",
     "title": "Taller Jesús, taller a Vilanova",
-    "subtitle": "Taller Jesús és taller a Carrer Major, 24, a Vilanova i la Geltrú. Atenció directa, sense intermediaris.",
+    "subtitle": "Taller Jesús és taller a Carrer Major, 24, , a Vilanova i la Geltrú. Atenció directa, sense intermediaris.",
     "ctaPrimary": "Trucar al taller",
     "ctaSecondary": "Com arribar-hi",
     "fact1": "Taller a Vilanova i la Geltrú",
@@ -154,7 +154,7 @@
     "whatsappCta": "Escriure per WhatsApp"
   },
   "footer": {
-    "tagline": "Taller a Carrer Major, 24, Vilanova i la Geltrú.",
+    "tagline": "Taller a Carrer Major, 24, , Vilanova i la Geltrú.",
     "navTitle": "Seccions",
     "contactTitle": "Contacte",
     "legalTitle": "Informació",
@@ -163,7 +163,7 @@
   },
   "meta": {
     "title": "Taller Jesús · Taller Jesús, taller a Vilanova · Vilanova i la Geltrú",
-    "description": "Taller a Carrer Major, 24, Vilanova i la Geltrú. Taller Jesús, amb atenció directa i telèfon de contacte.",
+    "description": "Taller a Carrer Major, 24, , Vilanova i la Geltrú. Taller Jesús, amb atenció directa i telèfon de contacte.",
     "ogAlt": "Taller Jesús, taller a Vilanova i la Geltrú"
   },
   "brand": {
@@ -188,7 +188,7 @@
     "priceNowLabel": "Amb nosaltres",
     "priceNow": "120 €",
     "priceNowNote": "l'any + IVA",
-    "priceEquiv": "Són 10 € al mes, tot inclòs.",
+    "priceEquiv": "",
     "features": [
       "Tres idiomes: català, castellà i anglès",
       "Preparada per a Google i per als assistents d'IA",
@@ -206,6 +206,6 @@
     "pill": "Què passa amb aquesta web?",
     "foot": "Pagament segur. {terms}. Si no la vols, la retirem quan acabi el període sense cap cost.",
     "termsLabel": "Condicions",
-    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+    "termsHref": "https://websites.datarellie.com/conditions.html"
   }
 }
